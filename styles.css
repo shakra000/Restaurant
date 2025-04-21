@@ -1,0 +1,240 @@
+/* General Styles */
+body {
+    font-family: 'Pacifico', cursive; /* Creative font for all text */
+    margin: 0;
+    padding: 0;
+    background-image: url('background.jpg');
+    background-size: cover;
+    background-position: center 10%; /* Move background down */
+    color: black; /* Default text color */
+    overflow: hidden; /* Prevent scrolling due to snowfall */
+  }
+  
+  /* Silver Glowing Animation */
+  .silver-glowing {
+    font-size: 2.5rem;
+    margin: 0;
+    color: silver; /* Silver color */
+    animation: silverGlow 1.5s infinite alternate; /* Glowing effect */
+  }
+  
+  @keyframes silverGlow {
+    from {
+      text-shadow: 0 0 10px silver, 0 0 20px silver, 0 0 30px silver, 0 0 40px silver;
+    }
+    to {
+      text-shadow: 0 0 20px silver, 0 0 30px silver, 0 0 40px silver, 0 0 50px silver;
+    }
+  }
+  
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.7); /* Semi-transparent white */
+    backdrop-filter: blur(5px); /* Glass effect */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  nav a {
+    color: black;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+  
+  nav a:hover {
+    color: #ffcc00;
+  }
+  
+  main {
+    min-height: calc(100vh - 120px); /* Full height minus header */
+    display: flex;
+    align-items: center; /* Center content vertically */
+    justify-content: center; /* Center content horizontally */
+    padding: 20px;
+  }
+  .about-text {
+    /* Remove position: fixed and bottom positioning */
+    position: relative; /* Change to relative */
+    margin: 100px auto; /* Center with margin */
+    left: auto; /* Reset left */
+    transform: none; /* Remove transform */
+    width: 80%;
+    max-width: 600px;
+    text-align: center;
+    animation: fadeIn 2s ease-in-out;
+    background: rgba(255, 255, 255, 0.7); /* Glass background */
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  }
+  
+  .about-text h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    animation: fadeIn 2s ease-in-out; /* Text fade-in animation */
+  }
+  
+  .about-text p {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    animation: fadeIn 3s ease-in-out; /* Text fade-in animation */
+  }
+  
+  .contact-info {
+    /* Remove position: fixed and bottom positioning */
+    position: relative; /* Change to relative */
+    margin: 100px auto; /* Center with margin */
+    left: auto; /* Reset left */
+    transform: none; /* Remove transform */
+    width: 80%;
+    max-width: 600px;
+    text-align: center;
+    animation: fadeIn 2s ease-in-out;
+    background: rgba(255, 255, 255, 0.7); /* Glass background */
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  }
+  
+  .social-icons {
+    margin-top: 20px;
+  }
+  
+  .contact-info h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    animation: fadeIn 2s ease-in-out; /* Text fade-in animation */
+  }
+  
+  .contact-info p {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    animation: fadeIn 3s ease-in-out; /* Text fade-in animation */
+  }
+  
+  .food-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background: rgba(255, 255, 255, 0.1); /* Very light glass effect */
+    backdrop-filter: blur(2px);
+    padding: 20px;
+    border-radius: 10px;
+  }
+  /* Update the food items in products page */
+ .food-item {
+  margin: 20px;
+  text-align: center;
+  background: transparent; /* Make background transparent */
+}
+
+.animated-image {
+  width: 300px;
+  height: 200px;
+  border-radius: 0; /* Remove rounded corners */
+  animation: slideIn 5s infinite ease-in-out;
+  border: none; /* Remove any borders */
+  box-shadow: none; /* Remove any shadows */
+  mix-blend-mode: multiply; /* Blend with background */
+  opacity: 0.9; /* Slightly transparent */
+}
+  
+  .animated-text {
+    font-size: 1.5rem;
+    margin-top: 10px;
+    animation: fadeIn 2s ease-in-out; /* Text fade-in animation */
+  }
+  
+  /* Snowfall Animation */
+  .snowfall {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; /* Allow interaction with elements below */
+    z-index: 1000; /* Ensure snow is above other content */
+  }
+  
+  .snowflake {
+    position: absolute;
+    color: #fff;
+    font-size: 1.5rem;
+    animation: fall linear infinite;
+  }
+  
+  @keyframes fall {
+    to {
+      transform: translateY(100vh);
+    }
+  }
+  
+  /* Keyframes for Animations */
+  @keyframes slideIn {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  @keyframes glow {
+    from { text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #ffcc00, 0 0 40px #ffcc00; }
+    to { text-shadow: 0 0 20px #fff, 0 0 30px #ffcc00, 0 0 40px #ffcc00, 0 0 50px #ffcc00; }
+  }
+  
+  .social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(5px);
+    padding: 15px;
+    border-radius: 10px;
+  }
+  
+  .social-icons img {
+    width: 30px;
+    height: 30px;
+    transition: transform 0.3s ease;
+    border: none;
+  }
+  
+  .social-icons img:hover {
+    transform: scale(1.2);
+  }
+  
+  /* Update the overlay for glass effect */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2); /* More transparent */
+  backdrop-filter: blur(5px); /* Glass blur effect */
+  z-index: -1;
+}
+
+/* Update the main content background for all pages except home */
+body:not(.home-page) main {
+  background: rgba(255, 255, 255, 0.1); /* Very transparent glass */
+  backdrop-filter: blur(3px);
+}
+
+/* Specifically for the about text and contact info */
+.about-text, .contact-info {
+  background: rgba(255, 255, 255, 0.3); /* Semi-transparent glass */
+  backdrop-filter: blur(5px);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
